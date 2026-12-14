@@ -1,0 +1,18 @@
+[project]
+name = "deepseek-mcp"
+version = "0.1.0"
+description = "MCP server over DeepSeek Search & Fetch API"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2",
+]
+
+[project.scripts]
+deepseek-mcp = "deepseek_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deepseek_mcp"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
